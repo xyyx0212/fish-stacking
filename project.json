@@ -1,0 +1,42 @@
+{
+  "engine": "cocos-creator",
+  "engineVersion": "3.8.0",
+  "projectType": "2d",
+  "designResolution": {
+    "width": 720,
+    "height": 1280,
+    "policy": 0
+  },
+  "startScene": "db://assets/scenes/Main.fire",
+  "scenes": [
+    "db://assets/scenes/Main.fire"
+  ],
+  "packages": {
+    "cocos": {
+      "enable": true
+    },
+    "wechatgame": {
+      "enable": true,
+      "appid": "",
+      "orientation": "portrait",
+      "deviceOrientation": "portrait",
+      "remoteUrl": "",
+      "contextType": 0,
+      "separateEngine": false,
+      "subpackages": []
+    }
+  },
+  "groups": [
+    {
+      "name": "default",
+      "textureFormat": ["jpg", "png", "webp"]
+    }
+  ],
+  "assets": {
+    "assets": "assets",
+    "internal": "internal",
+    "library": "library",
+    "temp": "temp",
+    "user": "user"
+  }
+}

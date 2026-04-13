@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\ProgramData\\\\cocos\\\\editors\")",
+      "Bash(dir \"C:\\\\ProgramData\\\\cocos\\\\editors\\\\Creator\")"
+    ]
+  }
+}
